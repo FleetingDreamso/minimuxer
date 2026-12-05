@@ -1252,7 +1252,7 @@ public final class IdeviceGateway: BaseDeviceGateway, DeviceGatewayAPI, @uncheck
                     let targetName = executableName ?? appId
                     throw IdeviceGatewayError(
                         .serviceError,
-                        reason: "应用“\(targetName)”未在运行。请先打开该应用并保持其在后台，然后再启用 JIT。"
+                        reason: "应用“\(targetName)”未在运行。请先打开该应用并保持它在后台，然后再启用 JIT。"
                     )
                 }
                 if pid > 0 {

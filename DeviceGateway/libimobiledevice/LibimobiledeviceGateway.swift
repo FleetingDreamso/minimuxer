@@ -1214,7 +1214,7 @@ public final class LibimobiledeviceGateway: BaseDeviceGateway, DeviceGatewayAPI,
             ) else {
                 throw LibimobiledeviceGatewayError(
                     .serviceError,
-                    reason: "应用“\(appId)”未在运行。请先打开该应用并保持其在后台，然后再启用 JIT。"
+                    reason: "应用“\(appId)”未在运行。请先打开该应用并保持它在后台，然后再启用 JIT。"
                 )
             }
             if pid > 0 {
